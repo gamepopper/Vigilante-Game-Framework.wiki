@@ -1,7 +1,11 @@
-Welcome to the Vigilante-Game-Framework wiki!
+Welcome to the Vigilante-Game-Framework wiki! Here is where you can find all the information you would need to use the Vigilante Framework.
 
-My main plan for this wiki and repo from a doc's perspective:
+What you'll find on the side:
+* Examples of some features and set up guides, so you don't have to rely on the Examples.
+
+TODO:
+* Feature List (Planned and Implemented)
+
+Additional Links:
 * [Code Documentation](https://gamepopper.github.io/Vigilante-Game-Framework/html/)
 * [Main Website](https://gamepopper.github.io/Vigilante-Game-Framework/)
-* Examples of some features and set up guides, so you don't have to rely on the Examples.
-* Feature List (Planned and Implemented)
