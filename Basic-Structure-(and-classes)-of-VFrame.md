@@ -1,4 +1,4 @@
-![VFrame's class diagram with VBase at the root.](Structure/ClassDiagram.png)
+![VFrame's class diagram with VBase at the root.](Structure/ClassDiagram.PNG)
 
 # VGroup
 
@@ -8,7 +8,7 @@
 `stateText->Add(version);`
 `Add(stateText);`
 
-All game objects are processed and rendered in the scene by being added to the VState, this is possible with VGroup which VState inherits from. VGroup is a special kind of array that will add objects to the scene, as well as other VGroup objects, making the process of handling game objects recursive. Once a state (or the game itself) is ready to be cleaned up and destroyed, all objects within the scene is cleaned up and destroyed as well, therefore any objects added to the VState (or added to a VGroup that's added to a VState) does not need to be destroyed, although the Destroy function (and the VState's Cleanup function) can be overridden in case any game or other objects need to be destroyed in a specific way.
+All game objects are processed and rendered in the scene by being added to the VState, this is possible with VGroup which VState inherits from. VGroup is a special kind of array that will add objects to the scene, as well as other VGroup objects, making the process of handling game objects recursively. Once a state (or the game itself) is ready to be cleaned up and destroyed, all objects within the scene is cleaned up and destroyed as well, therefore any objects added to the VState (or added to a VGroup that's added to a VState) does not need to be destroyed, although the Destroy function (and the state's Cleanup function) can be overridden in case any game or other objects need to be destroyed in a specific way.
 
 # VBase
 
